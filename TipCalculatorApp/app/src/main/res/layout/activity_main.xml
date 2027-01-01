@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:gravity="center_vertical"
+android:orientation="vertical"
+android:padding="32dp">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:text="Calculate Tip"
+    android:textSize="18sp" />
+
+<!-- حقل إدخال قيمة الفاتورة -->
+<EditText
+    android:id="@+id/bill_amount_edit_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="#F5E6E8"
+    android:hint="Bill Amount"
+    android:inputType="numberDecimal"
+    android:padding="16dp" />
+
+<!-- حقل إدخال نسبة الإكرامية -->
+<EditText
+    android:id="@+id/tip_percent_edit_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="24dp"
+    android:background="#F5E6E8"
+    android:hint="Tip Percentage"
+    android:inputType="numberDecimal"
+    android:padding="16dp" />
+
+<!-- سطر مفتاح التقريب لأعلى رقم -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="32dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Round up tip?"
+        android:textSize="16sp" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/round_up_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
+
+<!-- نص عرض النتيجة النهائية -->
+<TextView
+    android:id="@+id/tip_result_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:text="Tip Amount: $0.00"
+    android:textSize="28sp"
+    android:textStyle="bold" />
+
+</LinearLayout>
